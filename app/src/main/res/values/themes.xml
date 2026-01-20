@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.ExpenseManager"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- PRIMARY ORANGE -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- SECONDARY / HIGHLIGHTS -->
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- STATUS BAR -->
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+
+        <!-- DIALOG / PICKER / CONTROLS -->
+        <item name="colorControlActivated">@color/colorPrimary</item>
+        <item name="colorControlHighlight">@color/colorAccent</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+    </style>
+
+    <!-- Spinner text color -->
+    <style name="MySpinnerStyle">
+        <item name="android:textColor">@color/label_orange</item>
+    </style>
+
+</resources>

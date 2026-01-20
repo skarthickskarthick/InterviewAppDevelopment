@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ORANGE THEME COLORS -->
+    <color name="colorPrimary">#FF9800</color>        <!-- Main Orange -->
+    <color name="colorPrimaryDark">#F57C00</color>    <!-- Dark Orange -->
+    <color name="colorAccent">#FF9800</color>         <!-- Highlight -->
+
+    <!-- TEXT COLORS -->
+    <color name="black">#212121</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- OPTIONAL LABEL COLOR -->
+    <color name="label_orange">#B85D01</color>
+
+</resources>

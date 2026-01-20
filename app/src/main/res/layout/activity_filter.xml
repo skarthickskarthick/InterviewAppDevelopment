@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- HEADER  -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+      />
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+
+    <!-- TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Filter Transactions"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#B85D01"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- MONTH LABEL -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Month"
+        android:textColor="#DB7714"
+        android:layout_gravity="left"
+        android:layout_marginTop="8dp"/>
+
+    <!-- MONTH SPINNER -->
+    <Spinner
+        android:id="@+id/spinnerMonth"
+        android:layout_width="match_parent"
+        style="@style/MySpinnerStyle"
+        android:layout_height="wrap_content"
+        android:textColor="#B85D01"
+        android:layout_marginTop="4dp"/>
+
+    <!-- YEAR LABEL -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Year"
+        android:textColor="#DB7916"
+        android:layout_gravity="left"
+        android:layout_marginTop="16dp"/>
+
+    <!-- YEAR SPINNER -->
+    <Spinner
+        android:id="@+id/spinnerYear"
+        style="@style/MySpinnerStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"/>
+
+    <!-- BUTTON -->
+    <Button
+        android:id="@+id/btnApply"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply Filter"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#F57C00"
+        android:textColor="@android:color/white"/>
+
+</LinearLayout>
+</LinearLayout>
+
